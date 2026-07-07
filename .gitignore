@@ -1,0 +1,20 @@
+# Datasets (GeoTIFF patches, multi-GB) - regenerate with scripts/01 and 05
+data/
+
+# Model checkpoints (~100 MB each)
+models/*.pth
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors / tooling
+.vscode/
+.obsidian/
+.claude/
+
+.pytest_cache/

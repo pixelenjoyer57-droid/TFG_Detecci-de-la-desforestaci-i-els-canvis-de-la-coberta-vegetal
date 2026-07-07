@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Detection of deforestation and vegetation-cover change from satellite imagery (bi-temporal Attention Res-UNet)"
+abstract: >-
+  A reproducible deep-learning pipeline that detects yearly deforestation in the
+  Amazon from free optical satellite imagery. A bi-temporal Attention Res-UNet
+  (8-channel early fusion of two consecutive years) reaches F1 0.55 on an honest,
+  leakage-free test set, up from 0.43 for a single-image model, and is validated
+  against an independent reference (MapBiomas). Bachelor's thesis (TFG).
+type: software
+authors:
+  - family-names: Stoiciu
+    given-names: Adrian
+    affiliation: "Universitat Autonoma de Barcelona, Escola d'Enginyeria"
+identifiers: []
+keywords:
+  - deforestation
+  - change detection
+  - deep learning
+  - semantic segmentation
+  - remote sensing
+  - attention U-Net
+  - bi-temporal
+license: MIT
+date-released: "2026-06-30"
